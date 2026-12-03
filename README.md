@@ -32,4 +32,8 @@ PWM a = set PWM value a which should be 0-1023.
 
 TEMP = read RP2040 built-in sensor temperature (chip temperature).
 
+
+Digital Output Pin DO0-6 are mapped to GPIO22-16 and D7 is GPIO2.
+Digital Input Pin DI0-9 are mapped to GPIO6-15
+
 *IDN? = ID of the instrument.
